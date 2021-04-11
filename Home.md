@@ -1,3 +1,8 @@
+New after departure from WL Wiki
+
+https://translate.tandoor.dev/ recipe manager.
+
+
 
 Share Weblate translation projects not on https://hosted.weblate.org
 
